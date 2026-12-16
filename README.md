@@ -1,6 +1,6 @@
 ![Deloitte Digital](https://raw.githubusercontent.com/DeloitteDigitalAPAC/eslint-config-deloitte/master/dd-logo.png)
 
-# Deloitte Digital's ESLint Config [![Build Status](https://travis-ci.org/DeloitteDigitalAPAC/eslint-config-deloitte.svg?branch=master)](https://travis-ci.org/DeloitteDigitalAPAC/eslint-config-deloitte)
+# Deloitte Digital's ESLint Config [![CI](https://github.com/DeloitteAU/eslint-config-deloitte/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/DeloitteAU/eslint-config-deloitte/actions/workflows/ci.yml)
 
 
 These packages provides Deloitte Digital's code standards as an ESLint extensible config.
