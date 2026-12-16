@@ -3,5 +3,11 @@
     "packages/*"
   ],
   "npmClient": "yarn",
-  "version": "3.4.3"
+  "version": "3.4.3",
+  "command": {
+    "version": {
+      "conventionalCommits": true,
+      "changelog": false
+    }
+  }
 }

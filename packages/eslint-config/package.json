@@ -25,11 +25,16 @@
   "license": "BSD-3-Clause",
   "dependencies": {
     "@eslint/compat": "^2.1.1",
-    "eslint": "^10.15.0",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-new-with-error": "^2.0.0",
     "eslint-plugin-you-dont-need-lodash-underscore": "^6.14.0",
     "globals": "^17.15.0"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0 || ^10.0.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.15.0"
   },
   "publishConfig": {
     "access": "public"

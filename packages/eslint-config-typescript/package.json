@@ -28,10 +28,13 @@
   "dependencies": {
     "@deloitte-digital-au/eslint-config": "^3.4.2",
     "@typescript-eslint/eslint-plugin": "^8.76.0",
-    "@typescript-eslint/parser": "^8.76.0",
-    "eslint": "^10.15.0"
+    "@typescript-eslint/parser": "^8.76.0"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0 || ^10.0.0"
   },
   "devDependencies": {
+    "eslint": "^10.15.0",
     "globals": "^17.15.0"
   },
   "publishConfig": {
