@@ -24,7 +24,7 @@
   "author": "Deloitte Digital Australia (http://deloittedigital.com.au)",
   "license": "BSD-3-Clause",
   "dependencies": {
-    "eslint": "^6.0.1",
+    "eslint": "^10.0.0",
     "eslint-plugin-import": "^2.18.0",
     "eslint-plugin-new-with-error": "^2.0.0",
     "eslint-plugin-you-dont-need-lodash-underscore": "^6.5.0"
