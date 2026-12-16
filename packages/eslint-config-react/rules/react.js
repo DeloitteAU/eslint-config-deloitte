@@ -1,11 +1,17 @@
-module.exports = {
-	plugins: [
-		'react',
-	],
+const { fixupPluginRules } = require('@eslint/compat');
+const reactPlugin = require('eslint-plugin-react');
 
-	parserOptions: {
-		ecmaFeatures: {
-			jsx: true,
+module.exports = {
+	plugins: {
+		// eslint-plugin-react uses context APIs removed in ESLint 10
+		react: fixupPluginRules(reactPlugin),
+	},
+
+	languageOptions: {
+		parserOptions: {
+			ecmaFeatures: {
+				jsx: true,
+			},
 		},
 	},
 

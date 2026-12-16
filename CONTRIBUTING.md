@@ -4,7 +4,7 @@
 
 To get started please [fork](https://github.com/DeloitteDigitalAPAC/eslint-config-deloitte#fork-destination-box) this code on Github.
 
-At the root; run `npm install && npm run bootstrap`.
+At the root; run `yarn install`.
 
 ## Code structure
 
@@ -15,7 +15,7 @@ Currently the source is separated by ECMA version and technology. You will find 
 In order to run tests/lint:
 
 ```bash
-npm run test
+yarn test
 ```
 
 ## Publishing
