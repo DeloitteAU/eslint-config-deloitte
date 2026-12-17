@@ -1,5 +1,19 @@
 ## Changelog for Deloitte Digital's ESLint Config
 
+### [4.0.0]
+
+**Breaking changes.** Read [Migrating from 3.x to 4.0](./README.md#migrating-from-3x-to-40) before upgrading.
+
+- All configs are now ESLint flat config arrays. `.eslintrc.*` files and `extends` no longer work. Spread the config into `eslint.config.js` instead
+- `eslint` is now a peer dependency (`^9.0.0 || ^10.0.0`). Install it in your own project
+- Requires Node.js `^20.19.0 || ^22.13.0 || >=24`
+- Upgraded `@typescript-eslint/*` from 1.x to 8.x
+- Upgraded `eslint-plugin-import`, `eslint-plugin-react`, `eslint-plugin-jsx-a11y` and `eslint-plugin-you-dont-need-lodash-underscore`. Newer versions report some issues 3.x missed
+- The TypeScript config now lints `.ts` and `.tsx` files without `--ext`
+- Kept the 3.x behaviour of `no-unused-vars` (`caughtErrors: 'none'`) and `no-useless-computed-key` (`enforceForClassMembers: false`), which ESLint 9 changed
+- Fixed security audit findings in `minimatch` and `semver` that came in through ESLint 6
+- Upgraded lerna from 3 to 10 and moved CI from Travis to GitHub Actions
+
 ### [3.4.1]
 
 - Enforce `async () => {}` instead of `async() => {}`.

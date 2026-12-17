@@ -1,17 +1,4 @@
 module.exports = {
-	env: {
-		es6: true,
-	},
-
-	parserOptions: {
-		ecmaVersion: 6,
-		sourceType: 'module',
-		ecmaFeatures: {
-			generators: false,
-			objectLiteralDuplicateProperties: false,
-		},
-	},
-
 	rules: {
 		// enforces no braces where they can be omitted
 		// http://eslint.org/docs/rules/arrow-body-style
@@ -67,7 +54,8 @@ module.exports = {
 
 		// disallow useless computed property keys
 		// http://eslint.org/docs/rules/no-useless-computed-key
-		'no-useless-computed-key': 'error',
+		// enforceForClassMembers keeps the pre-ESLint 9 default
+		'no-useless-computed-key': ['error', { enforceForClassMembers: false }],
 
 		// disallow unnecessary constructor
 		// http://eslint.org/docs/rules/no-useless-constructor

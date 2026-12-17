@@ -1,11 +1,12 @@
-module.exports = {
-	env: {
-		browser: true,
-	},
+const globals = require('globals');
 
-	globals: {
-		DDIGITAL: true,
-		DD: true,
+module.exports = {
+	languageOptions: {
+		globals: {
+			...globals.browser,
+			DDIGITAL: true,
+			DD: true,
+		},
 	},
 
 	rules: {
@@ -75,7 +76,8 @@ module.exports = {
 
 		// Warn of Unused Variables
 		// http://eslint.org/docs/rules/no-unused-vars
-		'no-unused-vars': 'warn',
+		// caughtErrors keeps the pre-ESLint 9 default
+		'no-unused-vars': ['warn', { caughtErrors: 'none' }],
 
 		// Require or disallow strict mode directives
 		// babel inserts `'use strict';` for you, so if your project uses babel, override this rule to 'strict': ['error', 'never']
