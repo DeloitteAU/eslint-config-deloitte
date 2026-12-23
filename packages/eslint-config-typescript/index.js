@@ -1,8 +1,15 @@
-module.exports = {
-	parser: '@typescript-eslint/parser',
-	extends: [
-		'@deloitte-digital-au/eslint-config',
-		'./rules/typescript',
-	].map(require.resolve),
-	plugins: ['@typescript-eslint'],
-};
+const tsParser = require('@typescript-eslint/parser');
+const tsPlugin = require('@typescript-eslint/eslint-plugin');
+
+module.exports = [
+	...require('@deloitte-digital-au/eslint-config'),
+	{
+		languageOptions: {
+			parser: tsParser,
+		},
+		plugins: {
+			'@typescript-eslint': tsPlugin,
+		},
+	},
+	require('./rules/typescript'),
+];

@@ -4,7 +4,7 @@
 
 To get started please [fork](https://github.com/DeloitteDigitalAPAC/eslint-config-deloitte#fork-destination-box) this code on Github.
 
-At the root; run `npm install && npm run bootstrap`.
+At the root; run `yarn install`.
 
 ## Code structure
 
@@ -15,7 +15,7 @@ Currently the source is separated by ECMA version and technology. You will find 
 In order to run tests/lint:
 
 ```bash
-npm run test
+yarn test
 ```
 
 ## Publishing
@@ -31,6 +31,6 @@ Instructions for publishing new releases:
 - Do not manually change version numbers in `lerna.json` or `package.json` files (they are updated programatically).
 - Update the `CHANGELOG.md` file and add the changes to the git staging area. These changes will be included in the automatic commit that increments the version numbers. You don't need to commit them separately.
 - Run Lerna's publish command, and pass in your One Time Password for npm as an environment variable: `NPM_CONFIG_OTP=yourtoken lerna publish`.
-- Select the new version (or enter a custom one) adhering to the principles of [semantic versioning](https://semver.org/).
+- Lerna works out the new version from the [conventional commit](https://www.conventionalcommits.org/) messages since the last release tag. `fix:` gives a patch, `feat:` gives a minor, and a `!` after the type (`feat!:`) or a `BREAKING CHANGE:` footer gives a major. Check the proposed version before confirming. If it isn't what you expect, cancel and fix the commit history or pass a version explicitly (`lerna publish major`).
 
 Lerna will create a new release of the packages that have been updated. It will create a new git commit/tag and publish to npm.

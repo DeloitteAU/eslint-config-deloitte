@@ -1,16 +1,11 @@
+const { fixupPluginRules } = require('@eslint/compat');
+const importPlugin = require('eslint-plugin-import');
+
 module.exports = {
-	env: {
-		es6: true,
+	plugins: {
+		// eslint-plugin-import uses context APIs removed in ESLint 10
+		import: fixupPluginRules(importPlugin),
 	},
-
-	parserOptions: {
-		ecmaVersion: 6,
-		sourceType: 'module',
-	},
-
-	plugins: [
-		'import',
-	],
 
 	settings: {
 		'import/resolver': {

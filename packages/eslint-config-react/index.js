@@ -1,15 +1,11 @@
-module.exports = {
-	extends: [
-		'@deloitte-digital-au/eslint-config',
-		'./rules/react',
-		'./rules/jsx-a11y',
-	].map(require.resolve),
-	overrides: [
-		{
-			files: ['**/*.tsx'],
-			rules: {
-				'react/prop-types': 'off',
-			},	
+module.exports = [
+	...require('@deloitte-digital-au/eslint-config'),
+	require('./rules/react'),
+	require('./rules/jsx-a11y'),
+	{
+		files: ['**/*.tsx'],
+		rules: {
+			'react/prop-types': 'off',
 		},
-	],
-};
+	},
+];
